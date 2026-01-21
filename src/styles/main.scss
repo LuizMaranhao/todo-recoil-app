@@ -1,0 +1,61 @@
+$primary: #2563eb;
+$danger: #ef4444;
+$bg: #f8fafc;
+
+body {
+  background-color: $bg;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.todo-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+
+  .input-section {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+
+    input {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+    }
+
+    button {
+      background: $primary;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  }
+
+  .todo-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+
+    .completed {
+      text-decoration: line-through;
+      color: #94a3b8;
+    }
+
+    .delete-btn {
+      margin-left: auto;
+      color: $danger;
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+  }
+}
